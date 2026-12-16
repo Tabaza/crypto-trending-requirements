@@ -1,0 +1,25 @@
+list_id,list_name,category,option,duration,requirements,details
+dexscreener-trending,DexScreener Trending,DEX screeners,Solana,12h,MCAP $80k+; VOL $300k+,https://solanamaker.com/services/#dexscreener-trending
+dexscreener-trending,DexScreener Trending,DEX screeners,Solana,24h,MCAP $80k+; VOL $300k+,https://solanamaker.com/services/#dexscreener-trending
+dexscreener-trending,DexScreener Trending,DEX screeners,Ethereum / BSC,24h,LP $30k+; VOL $150k+,https://solanamaker.com/services/#dexscreener-trending
+dexscreener-trending,DexScreener Trending,DEX screeners,Base,24h,none,https://solanamaker.com/services/#dexscreener-trending
+dexscreener-trending,DexScreener Trending,DEX screeners,Arc / Robinhood Chain,24h,MCAP $40k+; VOL $100k+,https://solanamaker.com/services/#dexscreener-trending
+geckoterminal-trending,GeckoTerminal Trending,DEX screeners,Full Trending (Search + Pool Page),24h,"TXs 1,000+; VOL $20k+ / 24h",https://solanamaker.com/services/#geckoterminal-trending
+geckoterminal-trending,GeckoTerminal Trending,DEX screeners,Pool Page Trending,24h,"TXs 1,000+; VOL $20k+ / 24h",https://solanamaker.com/services/#geckoterminal-trending
+geckoterminal-trending,GeckoTerminal Trending,DEX screeners,Search Trending,24h,none,https://solanamaker.com/services/#geckoterminal-trending
+phantom-trending-searches,Phantom Trending Searches,Wallets and trading terminals,"Solana, Ethereum, BNB Chain, Base, Arc, Robinhood Chain, Polygon",24h,MCAP $50k+,https://solanamaker.com/services/#phantom-trending-searches
+phantom-chat-trending,Phantom Chat Trending,Wallets and trading terminals,Solana,24h,MCAP $200k+,https://solanamaker.com/services/#phantom-chat-trending
+padre-top,Padre Top 1–10,Wallets and trading terminals,"Solana, top 1–10",24h,TXs 500+; VOL $10k+ / 24h,https://solanamaker.com/services/#padre-top
+padre-trending-search,Padre Trending Search,Wallets and trading terminals,Solana,6h / 12h / 24h,TXs 500+; VOL $10k+ / 24h,https://solanamaker.com/services/#padre-trending-search
+axiom-viewers,Axiom Viewers,Wallets and trading terminals,"Solana, Ethereum, BNB Chain, Base, Robinhood Chain, Arc, HyperEVM, Ink, 1–500 viewers",12h / 24h,MCAP $20k+,https://solanamaker.com/services/#axiom-viewers
+gmgn-viewers,GMGN Viewers,Wallets and trading terminals,"Solana, Ethereum, BNB Chain, Base, Robinhood Chain, Arc, 1–500 viewers",12h / 24h,Listed on GMGN,https://solanamaker.com/services/#gmgn-viewers
+based-bot-most-viewed,Based Bot Most Viewed,Wallets and trading terminals,"Solana, Ethereum, BNB Chain, Base, Robinhood Chain, HyperEVM, Monad and more",24h,none,https://solanamaker.com/services/#based-bot-most-viewed
+solscan-trending,Solscan Trending,Block explorers,"Solana, top 1–5",24h,none,https://solanamaker.com/services/#solscan-trending
+etherscan-trending,Etherscan Trending,Block explorers,Top 1–3,24h,none,https://solanamaker.com/services/#etherscan-trending
+bscscan-trending,BscScan Trending,Block explorers,Top 1–3,24h,none,https://solanamaker.com/services/#bscscan-trending
+basescan-trending,BaseScan Trending,Block explorers,Top 1–3,24h,none,https://solanamaker.com/services/#basescan-trending
+robinscan-trending,RobinScan Trending,Block explorers,Top 1–3,24h,none,https://solanamaker.com/services/#robinscan-trending
+rugcheck-most-viewed,RugCheck Most Viewed,Data and safety sites,Solana,24h,RugCheck: Good,https://solanamaker.com/services/#rugcheck-most-viewed
+coingecko-search,CoinGecko Search,Data and safety sites,Main Trending list,24h,"Listed on CoinGecko; Rank #1,000 or better",https://solanamaker.com/services/#coingecko-search
+coingecko-country,CoinGecko Country,Data and safety sites,5 country Trending lists,24h,Listed on CoinGecko,https://solanamaker.com/services/#coingecko-country
+coinmarketcap-trending,CoinMarketCap Trending,Data and safety sites,Trending top 10,4h / 8h / 12h,Listed on CoinMarketCap; VOL $2M+ / 24h,https://solanamaker.com/services/#coinmarketcap-trending

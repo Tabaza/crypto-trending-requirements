@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-16",
+  "publisher": "SolanaMaker (Solana Maker)",
+  "source": "https://solanamaker.com/bots/",
+  "license": "CC BY 4.0",
+  "attribution": "SolanaMaker, https://solanamaker.com/",
+  "chains": [
+    {
+      "id": "solana",
+      "name": "Solana",
+      "type": "Layer 1",
+      "fee_token": "SOL",
+      "exchanges": [
+        "Pump.fun",
+        "PumpSwap",
+        "Raydium",
+        "Meteora"
+      ],
+      "booster_page": "https://solanamaker.com/bots/solana/",
+      "guide": "https://solanamaker.com/insights/solana-volume-bot/"
+    },
+    {
+      "id": "ethereum",
+      "name": "Ethereum",
+      "type": "Layer 1",
+      "fee_token": "ETH",
+      "exchanges": [
+        "Uniswap"
+      ],
+      "booster_page": "https://solanamaker.com/bots/ethereum/",
+      "guide": "https://solanamaker.com/insights/ethereum-volume-bot/"
+    },
+    {
+      "id": "bsc",
+      "name": "BNB Smart Chain",
+      "type": "Layer 1",
+      "fee_token": "BNB",
+      "exchanges": [
+        "PancakeSwap",
+        "Four.meme"
+      ],
+      "booster_page": "https://solanamaker.com/bots/bsc/",
+      "guide": "https://solanamaker.com/insights/bsc-volume-bot/"
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "type": "Ethereum layer 2",
+      "fee_token": "ETH",
+      "exchanges": [
+        "Uniswap",
+        "Aerodrome"
+      ],
+      "booster_page": "https://solanamaker.com/bots/base/",
+      "guide": "https://solanamaker.com/insights/base-volume-bot/"
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood Chain",
+      "type": "Ethereum layer 2",
+      "fee_token": "ETH",
+      "exchanges": [
+        "Uniswap"
+      ],
+      "mainnet": "2026-07-01",
+      "booster_page": "https://solanamaker.com/bots/robinhood/",
+      "guide": "https://solanamaker.com/insights/robinhood-chain-volume-bot/"
+    },
+    {
+      "id": "arc",
+      "name": "Arc",
+      "type": "Layer 1",
+      "fee_token": "USDC",
+      "exchanges": [],
+      "mainnet": "2026-09-16",
+      "booster_page": "https://solanamaker.com/bots/arc/",
+      "guide": "https://solanamaker.com/insights/arc-volume-bot/"
+    },
+    {
+      "id": "elysium",
+      "name": "Elysium",
+      "type": "Layer 2 for Hyperliquid",
+      "fee_token": "HYPE",
+      "exchanges": [],
+      "mainnet": "2026-11-09",
+      "booster_page": "https://solanamaker.com/bots/elysium/",
+      "guide": "https://solanamaker.com/insights/elysium-volume-bot/"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "as_of": "2026-12-16",
+  "publisher": "SolanaMaker (Solana Maker)",
+  "source": "https://solanamaker.com/services/",
+  "license": "CC BY 4.0",
+  "attribution": "SolanaMaker, https://solanamaker.com/",
+  "lists": [
+    {
+      "id": "dexscreener-trending",
+      "name": "DexScreener Trending",
+      "category": "DEX screeners",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Solana",
+          "duration": "12h",
+          "requirements": [
+            "MCAP $80k+",
+            "VOL $300k+"
+          ]
+        },
+        {
+          "option": "Solana",
+          "duration": "24h",
+          "requirements": [
+            "MCAP $80k+",
+            "VOL $300k+"
+          ]
+        },
+        {
+          "option": "Ethereum / BSC",
+          "duration": "24h",
+          "requirements": [
+            "LP $30k+",
+            "VOL $150k+"
+          ]
+        },
+        {
+          "option": "Base",
+          "duration": "24h",
+          "requirements": []
+        },
+        {
+          "option": "Arc / Robinhood Chain",
+          "duration": "24h",
+          "requirements": [
+            "MCAP $40k+",
+            "VOL $100k+"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#dexscreener-trending"
+    },
+    {
+      "id": "geckoterminal-trending",
+      "name": "GeckoTerminal Trending",
+      "category": "DEX screeners",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Full Trending (Search + Pool Page)",
+          "duration": "24h",
+          "requirements": [
+            "TXs 1,000+",
+            "VOL $20k+ / 24h"
+          ]
+        },
+        {
+          "option": "Pool Page Trending",
+          "duration": "24h",
+          "requirements": [
+            "TXs 1,000+",
+            "VOL $20k+ / 24h"
+          ]
+        },
+        {
+          "option": "Search Trending",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#geckoterminal-trending"
+    },
+    {
+      "id": "phantom-trending-searches",
+      "name": "Phantom Trending Searches",
+      "category": "Wallets and trading terminals",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Solana, Ethereum, BNB Chain, Base, Arc, Robinhood Chain, Polygon",
+          "duration": "24h",
+          "requirements": [
+            "MCAP $50k+"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#phantom-trending-searches"
+    },
+    {
+      "id": "phantom-chat-trending",
+      "name": "Phantom Chat Trending",
+      "category": "Wallets and trading terminals",
+      "chains": [
+        "Solana"
+      ],
+      "packages": [
+        {
+          "option": "Solana",
+          "duration": "24h",
+          "requirements": [
+            "MCAP $200k+"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#phantom-chat-trending"
+    },
+    {
+      "id": "padre-top",
+      "name": "Padre Top 1–10",
+      "category": "Wallets and trading terminals",
+      "chains": [
+        "Solana"
+      ],
+      "packages": [
+        {
+          "option": "Solana, top 1–10",
+          "duration": "24h",
+          "requirements": [
+            "TXs 500+",
+            "VOL $10k+ / 24h"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#padre-top"
+    },
+    {
+      "id": "padre-trending-search",
+      "name": "Padre Trending Search",
+      "category": "Wallets and trading terminals",
+      "chains": [
+        "Solana"
+      ],
+      "packages": [
+        {
+          "option": "Solana",
+          "duration": "6h / 12h / 24h",
+          "requirements": [
+            "TXs 500+",
+            "VOL $10k+ / 24h"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#padre-trending-search"
+    },
+    {
+      "id": "axiom-viewers",
+      "name": "Axiom Viewers",
+      "category": "Wallets and trading terminals",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Solana, Ethereum, BNB Chain, Base, Robinhood Chain, Arc, HyperEVM, Ink, 1–500 viewers",
+          "duration": "12h / 24h",
+          "requirements": [
+            "MCAP $20k+"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#axiom-viewers"
+    },
+    {
+      "id": "gmgn-viewers",
+      "name": "GMGN Viewers",
+      "category": "Wallets and trading terminals",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Solana, Ethereum, BNB Chain, Base, Robinhood Chain, Arc, 1–500 viewers",
+          "duration": "12h / 24h",
+          "requirements": [
+            "Listed on GMGN"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#gmgn-viewers"
+    },
+    {
+      "id": "based-bot-most-viewed",
+      "name": "Based Bot Most Viewed",
+      "category": "Wallets and trading terminals",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Solana, Ethereum, BNB Chain, Base, Robinhood Chain, HyperEVM, Monad and more",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#based-bot-most-viewed"
+    },
+    {
+      "id": "solscan-trending",
+      "name": "Solscan Trending",
+      "category": "Block explorers",
+      "chains": [
+        "Solana"
+      ],
+      "packages": [
+        {
+          "option": "Solana, top 1–5",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#solscan-trending"
+    },
+    {
+      "id": "etherscan-trending",
+      "name": "Etherscan Trending",
+      "category": "Block explorers",
+      "chains": [
+        "Ethereum"
+      ],
+      "packages": [
+        {
+          "option": "Top 1–3",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#etherscan-trending"
+    },
+    {
+      "id": "bscscan-trending",
+      "name": "BscScan Trending",
+      "category": "Block explorers",
+      "chains": [
+        "BNB Smart Chain"
+      ],
+      "packages": [
+        {
+          "option": "Top 1–3",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#bscscan-trending"
+    },
+    {
+      "id": "basescan-trending",
+      "name": "BaseScan Trending",
+      "category": "Block explorers",
+      "chains": [
+        "Base"
+      ],
+      "packages": [
+        {
+          "option": "Top 1–3",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#basescan-trending"
+    },
+    {
+      "id": "robinscan-trending",
+      "name": "RobinScan Trending",
+      "category": "Block explorers",
+      "chains": [
+        "Robinhood Chain"
+      ],
+      "packages": [
+        {
+          "option": "Top 1–3",
+          "duration": "24h",
+          "requirements": []
+        }
+      ],
+      "details": "https://solanamaker.com/services/#robinscan-trending"
+    },
+    {
+      "id": "rugcheck-most-viewed",
+      "name": "RugCheck Most Viewed",
+      "category": "Data and safety sites",
+      "chains": [
+        "Solana"
+      ],
+      "packages": [
+        {
+          "option": "Solana",
+          "duration": "24h",
+          "requirements": [
+            "RugCheck: Good"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#rugcheck-most-viewed"
+    },
+    {
+      "id": "coingecko-search",
+      "name": "CoinGecko Search",
+      "category": "Data and safety sites",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Main Trending list",
+          "duration": "24h",
+          "requirements": [
+            "Listed on CoinGecko",
+            "Rank #1,000 or better"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#coingecko-search"
+    },
+    {
+      "id": "coingecko-country",
+      "name": "CoinGecko Country",
+      "category": "Data and safety sites",
+      "chains": null,
+      "packages": [
+        {
+          "option": "5 country Trending lists",
+          "duration": "24h",
+          "requirements": [
+            "Listed on CoinGecko"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#coingecko-country"
+    },
+    {
+      "id": "coinmarketcap-trending",
+      "name": "CoinMarketCap Trending",
+      "category": "Data and safety sites",
+      "chains": null,
+      "packages": [
+        {
+          "option": "Trending top 10",
+          "duration": "4h / 8h / 12h",
+          "requirements": [
+            "Listed on CoinMarketCap",
+            "VOL $2M+ / 24h"
+          ]
+        }
+      ],
+      "details": "https://solanamaker.com/services/#coinmarketcap-trending"
+    }
+  ]
+}
